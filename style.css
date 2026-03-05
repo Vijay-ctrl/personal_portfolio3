@@ -1,0 +1,176 @@
+:root {
+   --primary: #2563eb;
+   --accent: #0ea5e9;
+   --dark: #0f172a;
+   --gray: #64748b;
+   --light: #f8fafc;
+   --white: #ffffff;
+   --radius: 14px;
+   --transition: all 0.3s ease;
+}
+
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+html {
+   scroll-behavior: smooth;
+}
+
+body {
+   font-family: 'Poppins', sans-serif;
+   background: linear-gradient(to bottom right, #f1f5f9, #e2e8f0);
+   color: var(--dark);
+   line-height: 1.7;
+}
+
+header {
+   background: rgba(15, 23, 42, 0.95);
+   padding: 25px 0;
+   position: sticky;
+   top: 0;
+   z-index: 1000;
+}
+
+header h1 {
+   text-align: center;
+   color: white;
+}
+
+nav ul {
+   display: flex;
+   justify-content: center;
+   gap: 30px;
+   list-style: none;
+   margin-top: 10px;
+}
+
+nav a {
+   text-decoration: none;
+   color: white;
+   font-weight: 500;
+   position: relative;
+}
+
+nav a:hover {
+   color: var(--accent);
+}
+
+section {
+   max-width: 1100px;
+   margin: 70px auto;
+   padding: 50px;
+   background: white;
+   border-radius: var(--radius);
+   box-shadow: 0 15px 40px rgba(0, 0, 0, 0.06);
+}
+
+section h2 {
+   margin-bottom: 20px;
+   color: var(--primary);
+}
+
+#about {
+   text-align: center;
+}
+
+#about img {
+   width: 180px;
+   border-radius: 50%;
+   margin-bottom: 20px;
+   border: 5px solid var(--primary);
+}
+
+#skills ul {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 10px;
+   list-style: none;
+}
+
+#skills li {
+   background: var(--light);
+   padding: 10px 15px;
+   border-radius: 20px;
+   border: 1px solid #e2e8f0;
+}
+
+form {
+   display: flex;
+   flex-direction: column;
+   gap: 15px;
+}
+
+input,
+textarea {
+   padding: 12px;
+   border-radius: 6px;
+   border: 1px solid #ccc;
+}
+
+button {
+   padding: 12px;
+   border: none;
+   border-radius: 6px;
+   background: linear-gradient(to right, var(--primary), var(--accent));
+   color: white;
+   cursor: pointer;
+}
+
+button:hover {
+   opacity: 0.9;
+}
+
+footer {
+   background: var(--dark);
+   color: white;
+   text-align: center;
+   padding: 25px;
+   margin-top: 40px;
+}
+
+body.dark {
+   background: #121212;
+   color: white;
+}
+
+.reveal {
+   opacity: 0;
+   transform: translateY(40px);
+   transition: 0.6s;
+}
+
+.reveal.active {
+   opacity: 1;
+   transform: translateY(0);
+}
+
+#topBtn {
+   position: fixed;
+   bottom: 30px;
+   right: 30px;
+   padding: 10px 15px;
+   font-size: 18px;
+   display: none;
+   cursor: pointer;
+}
+
+@media(max-width:768px) {
+
+   nav ul {
+      flex-direction: column;
+      gap: 10px;
+   }
+
+   section {
+      margin: 40px 20px;
+      padding: 30px;
+   }
+
+   #about img {
+      width: 140px;
+   }
+
+}
